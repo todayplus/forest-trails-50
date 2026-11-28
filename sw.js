@@ -1,5 +1,5 @@
 // 숲길 50선 서비스 워커 — 앱 파일은 캐시 우선(백그라운드 갱신), 오프라인에서도 열림
-const CACHE = 'trail50-v3';
+const CACHE = 'trail50-v4';
 const CORE = [
   './', './index.html', './manifest.webmanifest',
   './icon.svg', './icon-192.png', './icon-512.png', './icon-maskable-192.png', './icon-maskable-512.png', './apple-touch-icon.png',
